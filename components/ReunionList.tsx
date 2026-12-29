@@ -8,12 +8,12 @@ type ReunionListProps = {
 
 export default function ReunionList({ items, location }: ReunionListProps) {
   return (
-    <section className="section section--turquoise" id="reunion" aria-label="When we meet again">
+    <section className="section section--turquoise" id="reunion" aria-label="When we meet">
       <Reveal as="p" className="section__eyebrow">
         The plan
       </Reveal>
       <h2 className="section__title">
-        <KineticText text="When We Meet Again" />
+        <KineticText text="When We Meet" />
       </h2>
       <Reveal as="p" className="section__lede">
         A little list of everything I want to do with you in {location || "person"}.

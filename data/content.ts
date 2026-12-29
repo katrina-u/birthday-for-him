@@ -69,7 +69,7 @@ export const content = {
   ] as string[],
 
   // --- Wishes & prayers ---
-  wishesIntro: "A few things I keep hoping for you, Bubul:",
+  wishesIntro: "A few things I keep hoping for you, Baby:",
   wishes: [
     "May you always be healthy, happy, and at peace.",
     "May your dreams come true, one step at a time.",
@@ -177,7 +177,7 @@ export const content = {
     "But just a little more patience, love. Next year, April 2027, we'll finally get to see each other again in Davao! Plan palang pero sana matuloy. I can't wait to hold you, hug you for as long as I want, spend time with you, and finally make memories that don't have to happen through a screen. I don't need everything to be perfect or plan every second of our time together. I just want to be with you. Sana hindi na lang matapos agad yung time natin together. Until then, please remember that you're loved, missed, and always worth the wait. I'm counting down the days until I get to be beside you again. See you soon, my handsome boy. I love you! ♡",
   ] as string[],
 
-  // --- When we meet again (bucket list for the reunion) ---
+  // --- When we meet (bucket list for the reunion) ---
   reunionBucketList: [
     "Give you the biggest, tightest hug the moment I see you, followed by lots of kisses. I've missed you too much, by.",
 
